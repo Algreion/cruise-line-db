@@ -30,7 +30,7 @@ INSERT INTO Stops_at (cruise_code, port_code, arrival_date, arrival_time, depart
 INSERT INTO Cruises (code, name, departure_date, return_date, ship_imo)
     VALUES ('TST01', 'Test Cruise', '2027-09-10', '2027-09-03', '9874031');
 
--- 8. Ships that operated cruises cannot be deleted.
+-- 8. Ships that operated cruises (or have a maintenance record) cannot be deleted.
 DELETE FROM Ships WHERE imo = '9301456';
 
 -- 9. Deleting a ship with no cruises successfully deletes its cabins.
